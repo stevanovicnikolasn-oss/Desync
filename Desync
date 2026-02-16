@@ -1,0 +1,7 @@
+echo "# Desync" >> README.md 
+git init 
+git add README.md 
+git commit -m "prvi commit" 
+git branch -M main 
+git remote add origin https://github.com/stevanoviccinolasn-oss/Desync.git
+ git push -u origin main
